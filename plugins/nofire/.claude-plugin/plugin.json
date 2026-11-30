@@ -1,0 +1,11 @@
+{
+  "name": "nofire",
+  "displayName": "NOFire AI",
+  "version": "1.0.0",
+  "description": "Bring NOFire AI production context into Claude Code: read investigations and root causes, see services, owners, dependencies and recent changes, check a deploy's risk before you ship, and build agents for production work.",
+  "author": { "name": "NOFire AI", "email": "support@nofire.ai", "url": "https://nofire.ai" },
+  "homepage": "https://docs.nofire.ai/mcp/getting-started",
+  "repository": "https://github.com/NOFireAI/claude-code-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["sre", "incidents", "deployment-risk", "root-cause-analysis", "observability", "mcp"]
+}

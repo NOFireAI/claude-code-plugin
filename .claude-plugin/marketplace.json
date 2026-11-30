@@ -1,0 +1,14 @@
+{
+  "name": "nofire",
+  "description": "NOFire AI plugins for Claude Code",
+  "owner": { "name": "NOFire AI", "email": "support@nofire.ai", "url": "https://nofire.ai" },
+  "plugins": [
+    {
+      "name": "nofire",
+      "source": "./plugins/nofire",
+      "description": "Bring NOFire AI production context into Claude Code: read investigations and root causes, see services, owners, dependencies and recent changes, check a deploy's risk before you ship, and build agents for production work.",
+      "category": "monitoring",
+      "tags": ["sre", "incidents", "deployment-risk", "root-cause-analysis", "observability"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nofire": {
+      "type": "http",
+      "url": "https://mcp.nofire.ai/mcp"
+    }
+  }
+}
