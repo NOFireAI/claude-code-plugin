@@ -43,6 +43,14 @@ The MCP server offers tools for the entity graph (`nofire_search_entities`, `nof
 - **Signed out after a while:** sign in again the same way.
 - **Update the plugin:** `/plugin marketplace update nofire`.
 
+## Data and network
+
+- The plugin ships configuration and skill text only. It has no scripts, hooks, executables or dependencies, and it runs nothing on your machine.
+- The only network destination it declares is the NOFire AI MCP server, `https://mcp.nofire.ai/mcp`. Sign-in happens in your browser on `https://my.nofire.ai` with OAuth. The plugin never sees or stores your password, and no API key is written to disk by the plugin.
+- When you ask a question, your client sends the matching tool call to NOFire AI and gets the result back. What you can read or change follows your role in NOFire AI. The skills that save something (`/nofire:build-agent`) tell you what they will save and wait for your yes first.
+- The plugin does not store data itself. Tool results are part of your conversation, so they are handled by your client and your model provider under your own plan and settings. NOFire AI handles your account data under its [privacy policy](https://nofire.ai/policy).
+- The plugin is not meant for people under 18.
+
 ## Support
 
 [docs.nofire.ai/mcp/getting-started](https://docs.nofire.ai/mcp/getting-started) or support@nofire.ai.
